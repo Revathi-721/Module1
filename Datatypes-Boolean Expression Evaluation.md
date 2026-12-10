@@ -26,10 +26,7 @@ print("c:",c)
 print("d:",d)
 ~~~
 ## Output
-~~~
-a is False
-b is True
-c: 2
-d: 9
-~~~
+<img width="421" height="225" alt="Screenshot 2026-12-10 095616" src="https://github.com/user-attachments/assets/59d67fee-f8d3-4b9e-a9d6-e2b6ea14e617" />
+
 ## Result
+Thus the program executed successfully
