@@ -20,8 +20,7 @@ else:
    print("ODD")
 ~~~
 ## Output
-~~~
-Enter a number:10
-EVEN
-~~~
+<img width="443" height="225" alt="Screenshot 2026-12-10 095458" src="https://github.com/user-attachments/assets/a746f0eb-a45d-4322-9b0f-c4e8ea414278" />
+
 ## Result
+Thus the program executed successfully
