@@ -21,12 +21,7 @@ print(x.real)
 print(x.imag)
 ~~~
 ## Output
-~~~
-2
-3
-(2+3j)
-2.0
-3.0
+<img width="382" height="261" alt="Screenshot 2026-12-10 095902" src="https://github.com/user-attachments/assets/ab02044b-9aa9-4694-aac8-cc04e1581b89" />
 
-~~~
 ## Result
+Thus the program executed successfully
