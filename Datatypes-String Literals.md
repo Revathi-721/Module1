@@ -14,8 +14,8 @@ men_stepped_on_the_moon=input()
 print(men_stepped_on_the_moon)
 ~~~
 ## Output
-~~~
-Panda
-Panda
-~~~
+<img width="318" height="170" alt="Screenshot 2026-12-10 100027" src="https://github.com/user-attachments/assets/e96d0a79-d6ae-4a1d-9805-3dca60e66ccc" />
+
 ## Result
+
+Thus the program executed successfully
